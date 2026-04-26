@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/aziza/Downloads/Aziza_Demo-main/**)",
+      "Bash(npx tsc *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"const pkg = require\\('./node_modules/react-leaflet/package.json'\\); console.log\\(pkg.version, pkg.peerDependencies\\)\")",
+      "Bash(node -e \"const m = require\\('./node_modules/react-leaflet'\\); console.log\\(Object.keys\\(m\\).join\\(', '\\)\\)\")",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5174)",
+      "Bash(curl -s http://localhost:5175/src/pages/DashboardPage.tsx)",
+      "Bash(curl -s \"http://localhost:5175/\")"
+    ]
+  }
+}
